@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pc": {
+      "command": "pc_mcp.py",
+      "args": []
+    },
+    "roblox": {
+      "command": "launch_studio_mcp.py",
+      "args": []
+    }
+  }
+}
